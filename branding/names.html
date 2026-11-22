@@ -11,6 +11,7 @@
 :root{
   --paper:#F4F8FF; --surface:#FFFFFF; --ink:#14213D; --muted:#4A5878; --rule:#CFDCF0;
   --blue:#1F6FEB;
+  --s-pick:#9A5B00;   --s-pick-bg:#FFE9A6;
   --s-short:#1F6FEB;  --s-short-bg:#E3EEFF;
   --s-liked:#0E8A61;  --s-liked-bg:#DCF7EC;
   --s-free:#5E8A00;   --s-free-bg:#EEF8D6;
@@ -45,6 +46,8 @@ section > p{margin:0 0 16px;color:var(--muted);font-family:"Atkinson Hyperlegibl
 .patch p{margin:0 0 6px;font-size:16px}
 .patch .risk{color:var(--muted)}
 .patch .meta{font-size:13px;color:var(--muted);margin-top:8px}
+.st-pick{--c:var(--s-pick);--bg:var(--s-pick-bg)}
+.st-pick .name{font-size:32px}
 .st-short{--c:var(--s-short);--bg:var(--s-short-bg)}
 .st-liked{--c:var(--s-liked);--bg:var(--s-liked-bg)}
 .st-free{--c:var(--s-free);--bg:var(--s-free-bg)}
@@ -74,6 +77,7 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
       <li>May also point to self-tracking and personal insight.</li>
       <li>Ideally contain ME (or CFS, encephalomyelitis): ME reads as both the illness and "me".</li>
       <li>Inspiration welcome from democracy, teamwork, self-inquiry, mythology, pop culture, cartoons.</li>
+      <li>A German name is preferred where possible (Alex, 20 Nov 2026). German ME/CFS and Long Covid organisations mostly use descriptive or English names (Deutsche Gesellschaft für ME/CFS, Fatigatio, Lost Voices Stiftung, ME/CFS Research Foundation, Long COVID Deutschland); NichtGenesen is the one German wordplay.</li>
     </ul>
   </div>
   <div id="avoid">
@@ -89,14 +93,41 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
     <h2>How availability is checked</h2>
     <ul>
       <li>Web search of store listings: indicative only.</li>
-      <li>Apple: name must be unique; definitive test is entering it in App Store Connect.</li>
+      <li>Apple: name must be unique; definitive test is entering it in App Store Connect. Uniqueness applies to the full store name (up to 30 characters), not to the label under the home screen icon.</li>
+      <li>Reserving on Apple: creating an app record in App Store Connect claims the name at once, before any build or review; several records with different names are possible. Needs the paid Developer Program. An old rule released names after 180 days without a build; whether it still applies is unclear (forum reports, 20 Nov 2026).</li>
       <li>Google Play: names are not unique, so only search visibility and confusion matter.</li>
       <li>Trademark: DPMA register and TMview.</li>
+      <li>Domains: DNS name-server lookup plus whois or registry RDAP. "Unregistered" means free at the time of the check; only the registrar's checkout is definitive.</li>
+    </ul>
+  </div>
+  <div id="cart">
+    <h2>Bought, 20 Nov 2026</h2>
+    <ul>
+      <li>Registered at Porkbun on 20 Nov 2026, confirmed at the registries on 22 Nov 2026. Renewal due 20 Nov 2027.</li>
+      <li>Study ME: studyme.org</li>
+      <li>MEjority: mejority.de, mejority.app</li>
+      <li>inquireME: inquireme.de, inquireme.app</li>
+      <li>verstehME: verstehme.de, versteh.me</li>
+      <li>patchME: patchme.now (renews at $31.41; decide by 20 Oct 2027)</li>
+      <li>Optional future buys (Alex, 22 Nov 2026): mejority.org, left open on purpose (only .app secured, plus .de because it is so cheap), and verstehme.com.</li>
+      <li>Also not bought, still unregistered on 22 Nov 2026: inquireme.org, studyme.net, ntrials.de / .org.</li>
+      <li>Taken by others: mejority.com, patchme.org, patchme.net, patchme.app, studyme.com / .de / .app, inquire.me, inquireme.com, ntrials.com.</li>
+      <li>The running list of domains lives in Alex's notes (Projekte, page Domains).</li>
+    </ul>
+  </div>
+  <div id="domain-plan">
+    <h2>Which name goes where</h2>
+    <ul>
+      <li>App: Study ME first, MEjority as the alternative; patchME and inquireME also still in play. The final name is decided with the team, after the names are reserved in App Store Connect. Domains: studyme.org / studyme.net and mejority.de / .org / .app.</li>
+      <li>ME/CFS research site: separate from the app. Open. Candidates: patchme.now (still a favourite), verstehME (liked), or the app name that is not used for the app.</li>
+      <li>Umbrella for ventures outside ME/CFS: needs its own name, not tied to the illness. Open.</li>
+      <li>App names to look at again: ScoreME, N-Trials.</li>
     </ul>
   </div>
 </div>
 
 <div class="keyrow" aria-label="Status colours">
+  <span style="--c:var(--s-pick)">Decided</span>
   <span style="--c:var(--s-short)">Shortlist</span>
   <span style="--c:var(--s-liked)">Liked</span>
   <span style="--c:var(--s-free)">Appears free</span>
@@ -106,27 +137,42 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
   <span style="--c:var(--s-rej)">Rejected</span>
 </div>
 
+<section id="decided">
+<h2>Decided</h2>
+<p>Order set by Alex on 20 Nov 2026: Study ME first, MEjority as the alternative. MEjority had been fixed as the app name earlier the same day. Study ME still has to pass the name check in App Store Connect.</p>
+<div class="quilt">
+  <article class="patch st-pick" id="N-study-me" data-status="decided">
+    <div class="name">Study ME</div>
+    <p>First choice for the app name (Alex, 20 Nov 2026). Study yourself, study the illness.</p>
+    <p>Domains: studyme.org and studyme.net were unregistered on 20 Nov 2026 and are in Alex's cart; studyme.now is unregistered too. studyme.com, .de and .app are taken; according to Alex, .com belongs to the N-of-1 tracker app.</p>
+    <p class="risk">Risk: StudyMe (HPI Potsdam) is an N-of-1 app in the same niche on Google Play. No iOS version found, so Apple's name check may pass, but spoken the names are identical. Alex's view (20 Nov 2026): the name is generic enough that the app owner has little ground to object; if they do, he would give in.</p>
+    <p>As an app name (20 Nov 2026): Alex calls it the coolest name. The iOS App Store already has an app named exactly "StudyMe" (Education, Wellspring International Education), so the bare name is taken there. Near-identical names do coexist when the full store name differs: "Solve Me - Number puzzle fun" and "SolveMe - AI Photo Math Solver" are both live. A store name such as "Study ME - [descriptor]" should therefore pass, with "Study ME" as the home screen label, which does not have to be unique. Whether "Study ME" alone passes is unknown until it is entered in App Store Connect.</p>
+    <div class="meta">Checked: web search, 3 Nov 2026; DNS, whois, App Store search (DE, US), 20 Nov 2026</div>
+  </article>
+  <article class="patch st-pick" id="N-mejority" data-status="decided">
+    <div class="name">MEjority</div>
+    <p>Alternative if Study ME fails (Alex, 20 Nov 2026). Pun on majority: strength in numbers, ME as illness and self.</p>
+    <p>Domains chosen: mejority.de, mejority.org, mejority.app. All three were unregistered on 20 Nov 2026; purchase by Alex not yet confirmed.</p>
+    <p class="risk">mejority.com is taken (registered 2020, GoDaddy). App Store: no app named MEjority found; the US store has "MAJORITY: Mobile banking" (Finance), which sounds the same when spoken. Trademark (DPMA, TMview) not checked.</p>
+    <div class="meta">Origin: democracy direction. Checked: DNS, whois, registry RDAP, App Store search (DE, US), 20 Nov 2026</div>
+  </article>
+</div>
+</section>
+
 <section id="shortlist">
 <h2>Shortlist</h2>
-<p>The three best so far (3 Nov 2026).</p>
+<p>The three best as of 3 Nov 2026. Study ME and MEjority moved to Decided on 20 Nov 2026. patchME remains a candidate for the ME/CFS research site and is still one of Alex's favourites.</p>
 <div class="quilt">
-  <article class="patch st-short" id="N-mejority" data-status="shortlist">
-    <div class="name">MEjority</div>
-    <p>Pun on majority: strength in numbers, ME as illness and self.</p>
-    <p class="risk">Not yet checked for availability.</p>
-    <div class="meta">Origin: democracy direction</div>
-  </article>
   <article class="patch st-short" id="N-patchme" data-status="shortlist">
     <div class="name">patchME</div>
-    <p>Patchwork of many data points; a patch is a fix; ME/CFS is currently managed through many small interventions that compound into marginal gains.</p>
-    <p class="risk">Risk: "patch" can read as band-aid or quick fix. Not yet checked.</p>
-    <div class="meta">Origin: Jarvis</div>
-  </article>
-  <article class="patch st-short" id="N-study-me" data-status="shortlist">
-    <div class="name">Study ME</div>
-    <p>Study yourself, study the illness.</p>
-    <p class="risk">Risk: StudyMe (HPI Potsdam) is an N-of-1 app in the same niche on Google Play. No iOS version found, so Apple's name check may pass, but spoken the names are identical.</p>
-    <div class="meta">Checked: web search, 3 Nov 2026</div>
+    <p>patchWork - many stitched-together N=1 trials, a patchwork of many datapoints</p>
+    <p>patching a an analogy to current treatment approaches (no real solution)</p>
+    <p>ME/CFS is currently managed through many small interventions that compound into marginal gains.</p>
+    <p>Alex's reasoning (20 Nov 2026): there is no cure until genetic or epigenetic therapies exist. Serious chronic illnesses are patched, not cured: HIV and diabetes are held in check only as long as the treatment continues. Seen from software, a patch is applied to a dysfunctional system, and many patches aimed at different mechanisms add up (compounding marginal gains). The name calls on developers to ship a patch for the illness.</p>
+    <p>Alex's concern (20 Nov 2026): some people may take "patch me" as an insult ("why patch me, I am fine as I am"), and "patch" also reads as a plaster, which sounds trivial. He wants a name people feel and agree on. After weighing it: still one of his favourites (20 Nov 2026).</p>
+    <p>Domains: Alex wants patchme.now and patchme.net (20 Nov 2026).</p>
+    <p class="risk">Risk: "patch" can read as band-aid or quick fix. patchme.net has been registered since 15 Apr 2024 (IONOS), so a shop offer is probably a resale. patchme.now is unregistered (registry RDAP, 20 Nov 2026). patchme.org, .de, .com and .app are taken.</p>
+    <div class="meta">Origin: Jarvis. Checked: DNS, whois, 20 Nov 2026</div>
   </article>
 </div>
 </section>
@@ -134,54 +180,18 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
 <section id="liked">
 <h2>Liked</h2>
 <div class="quilt">
+  <article class="patch st-liked" id="N-verstehme" data-status="liked"><div class="name">verstehME</div><p>German: understand ME ("versteh ME"). Alex: cool (20 Nov 2026), though he would still rather use Study ME.</p><div class="meta">Domains: verstehme.now, .org, .net, .de, .app and .com all unregistered. Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
   <article class="patch st-liked" id="N-n-plus-1" data-status="liked">
     <div class="name">n+1</div>
     <p>Wink at n-of-1, and every user adds +1 to the sample size of the shared study. Former favourite.</p>
     <p class="risk">No App Store app found. Google Play has "N+1: Next Number" (other category). n+1 is also a US literary magazine. The "+" is awkward in search, URLs and speech.</p>
     <div class="meta">Checked: web search, 31 Oct 2026</div>
   </article>
-  <article class="patch st-liked" id="N-meassembly" data-status="liked">
-    <div class="name">MEassembly</div>
-    <p>A gathering or parliament of people with ME; starts with "meas…" as in measure.</p>
-    <p class="risk">Hard to read at first glance; needs clear capitalisation.</p>
-  </article>
-  <article class="patch st-liked" id="N-me-alliance" data-status="liked">
-    <div class="name">ME Alliance</div>
-    <p>Joined forces.</p>
-    <p class="risk">Sounds like an advocacy organisation; ME Association and #MEAction exist.</p>
-  </article>
-  <article class="patch st-liked" id="N-me-ally" data-status="liked">
-    <div class="name">ME ally</div>
-    <p>Warm, friendly companion.</p>
-    <p class="risk">A bit soft, little science.</p>
-  </article>
   <article class="patch st-liked" id="N-inquireme" data-status="liked">
     <div class="name">inquireME</div>
-    <p>Self-inquiry, and inquiry into the illness.</p>
-  </article>
-  <article class="patch st-liked" id="N-quorum" data-status="liked">
-    <div class="name">Quorum</div>
-    <p>Enough voices to decide; enough data to reach evidence.</p>
-  </article>
-  <article class="patch st-liked" id="N-piecewise" data-status="liked">
-    <div class="name">Piecewise</div>
-    <p>Piece by piece toward understanding, with a quiet "wise".</p>
-  </article>
-  <article class="patch st-liked" id="N-ensemble" data-status="liked">
-    <div class="name">Ensemble</div>
-    <p>Many small parts, one result; also a statistics and ML term.</p>
-  </article>
-  <article class="patch st-liked" id="N-mosaic" data-status="liked">
-    <div class="name">Mosaic</div>
-    <p>Each tile is small; together they form the picture.</p>
-  </article>
-  <article class="patch st-liked" id="N-mycelium" data-status="liked">
-    <div class="name">Mycelium</div>
-    <p>The underground network that shares nutrients between trees; "MyCelium" reads as personal and collective.</p>
-  </article>
-  <article class="patch st-liked" id="N-tributary" data-status="liked">
-    <div class="name">Tributary</div>
-    <p>Small streams that together become a river.</p>
+    <p>Self-inquiry, and inquiry into the illness. Alex still finds it pretty good, later the same day "hammergeil" as an app name (20 Nov 2026).</p>
+    <p class="risk">No app with "inquire" in its name found in the App Store (DE, US). inquire.me itself has been registered since 2008 (GoDaddy).</p>
+    <div class="meta">Domains: inquireme.de, .org, .net, .app and .now unregistered, .com taken. Checked: DNS, whois, registry RDAP, App Store search, 20 Nov 2026</div>
   </article>
 </div>
 </section>
@@ -193,7 +203,7 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
   <article class="patch st-free" id="N-probando" data-status="appears-free"><div class="name">Probando</div><p>From "Proband", the person being tested.</p></article>
   <article class="patch st-free" id="N-ownsight" data-status="appears-free"><div class="name">Ownsight</div><p>Insight into your own data; curiosity rather than ordeal.</p></article>
   <article class="patch st-free" id="N-selfprobe" data-status="appears-free"><div class="name">Selfprobe</div><p>Probing yourself.</p></article>
-  <article class="patch st-free" id="N-n-trials" data-status="appears-free"><div class="name">N Trials</div><p>Direct reference to N-of-1 trials.</p><p class="risk">Disliked: "trial" sounds like an ordeal.</p></article>
+  <article class="patch st-free" id="N-n-trials" data-status="appears-free"><div class="name">N Trials</div><p>Direct reference to N-of-1 trials.</p><p class="risk">Disliked: "trial" sounds like an ordeal.</p><p>Back in discussion as "N-Trials" (Alex, 20 Nov 2026). ntrials.de, .org, .net, .app, .now and all n-trials endings unregistered; ntrials.com taken. No app with this name found in the App Store (DE, US). Checked 20 and 22 Nov 2026.</p></article>
 </div>
 </section>
 
@@ -201,6 +211,7 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
 <h2>Inspiration</h2>
 <p>Probably taken, kept for the ideas they carry.</p>
 <div class="quilt">
+  <article class="patch st-insp" id="N-decodeme" data-status="inspiration"><div class="name">decodeME</div><p>Decode the illness. Taken in this field: DecodeME is the large UK genetic study of ME/CFS. Only decodeme.now is unregistered (20 Nov 2026).</p></article>
   <article class="patch st-insp" id="N-crossover" data-status="inspiration"><div class="name">Crossover</div><p>The design principle behind N-of-1: you are your own control. Taken as an app name.</p></article>
   <article class="patch st-insp" id="N-crosswalk" data-status="inspiration"><div class="name">Crosswalk</div><p>The psychometric term for what the symptom tree does: translating between instruments. A crossing everyone uses together.</p></article>
 </div>
@@ -210,10 +221,10 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
 <h2>Proposed, no verdict yet</h2>
 <div class="quilt">
   <article class="patch st-idea" id="N-agora" data-status="idea"><div class="name">Agora</div><p>The public square of ancient Athens; shared space for insight.</p></article>
-  <article class="patch st-idea" id="N-me-census" data-status="idea"><div class="name">ME Census</div><p>Everyone gets counted; literally data collection.</p></article>
+  <article class="patch st-idea" id="N-me-census" data-status="idea"><div class="name">ME Census</div><p>Everyone gets counted; literally data collection.</p><div class="meta">Domains: mecensus.org, .de, .com and .app unregistered. Checked: DNS, whois, 20 Nov 2026</div></article>
   <article class="patch st-idea" id="N-metropolis" data-status="idea"><div class="name">MEtropolis</div><p>A whole city (polis) of people with ME.</p></article>
   <article class="patch st-idea" id="N-messemble" data-status="idea"><div class="name">MEssemble</div><p>Wink at "assemble": everyone brings their piece.</p></article>
-  <article class="patch st-idea" id="N-stone-soup" data-status="idea"><div class="name">Stone Soup</div><p>Folk tale: everyone adds one ingredient and it becomes a feast. Public domain.</p></article>
+  <article class="patch st-idea" id="N-stone-soup" data-status="idea"><div class="name">Stone Soup</div><p>Folk tale: everyone adds one ingredient and it becomes a feast. Public domain. German: Steinsuppe.</p><div class="meta">Domains: steinsuppe.de and .org unregistered. Checked: DNS, whois, 20 Nov 2026</div></article>
   <article class="patch st-idea" id="N-delphi" data-status="idea"><div class="name">Delphi</div><p>"Know thyself" at the oracle; the Delphi method pools many judgments. Likely taken alone; "Delphi ME" possible.</p></article>
   <article class="patch st-idea" id="N-ariadne" data-status="idea"><div class="name">Ariadne</div><p>Her thread guides through the labyrinth: data as the thread through the maze of symptoms.</p></article>
   <article class="patch st-idea" id="N-argo" data-status="idea"><div class="name">Argo</div><p>Many heroes, one ship, a shared quest.</p></article>
@@ -232,6 +243,14 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
   <article class="patch st-idea" id="N-sample-of-one" data-status="idea"><div class="name">Sample of One</div><p>The n-of-1 idea in plain words. Variant: Study of One.</p></article>
   <article class="patch st-idea" id="N-melab" data-status="idea"><div class="name">MeLab</div><p>Your own lab.</p></article>
   <article class="patch st-idea" id="N-selftrial" data-status="idea"><div class="name">Selftrial</div><p>Variants: OwnTrial, Trial and Me. Same "trial" problem as N Trials.</p></article>
+  <article class="patch st-idea" id="N-scoreme" data-status="idea"><div class="name">ScoreME</div><p>Your check-ins become a score. From Alex's notes; on 20 Nov 2026 he asked to look at it again as an app name.</p><p class="risk">scoreme.org, .de, .com, .app and .net are all registered. The App Store has score-keeping apps with close names (MGO-ScoreMe, Scorème, ScoreMate); no app named exactly ScoreMe found.</p><div class="meta">Checked: DNS, App Store search (DE, US), 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-solveme" data-status="idea"><div class="name">solveME</div><p>Solve the illness, solve my own case. Found by Alex on 20 Nov 2026.</p><p class="risk">Close to Solve M.E. (Solve ME/CFS Initiative), a large US research charity. solveme.now is unregistered (registry RDAP, 20 Nov 2026). The iOS App Store has "Solve Me - Number puzzle fun" (Games) and "SolveMe - AI Photo Math Solver" (Education).</p><div class="meta">Origin: Alex, 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-poolme" data-status="idea"><div class="name">poolME</div><p>Pooling the data of many people. From Alex's notes.</p><p class="risk">poolme.org and .app unregistered; .de and .com taken. The US App Store has "Pool Me." (Sports).</p><div class="meta">Checked: DNS, whois, registry RDAP, App Store search (DE, US), 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-seeme" data-status="idea"><div class="name">SeeME</div><p>From Alex's notes, no rationale recorded.</p><p class="risk">seeme.org, .de, .com and .app are all registered.</p><div class="meta">Checked: DNS, 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-mitmessen" data-status="idea"><div class="name">mitMEssen</div><p>German: to measure along. Joining in (mitmachen) plus measuring (messen).</p><div class="meta">Domains: mitmessen.de and .org unregistered. Checked: DNS, whois, 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-messbar" data-status="idea"><div class="name">MEssbar</div><p>German: measurable. Makes the illness measurable.</p><p class="risk">messbar.de is taken; messbar.org, messbar-me.de and messbar-me.org unregistered.</p><div class="meta">Checked: DNS, whois, 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-zusammenmessen" data-status="idea"><div class="name">zusamMEnmessen</div><p>German: measuring together.</p><p class="risk">Long, and the ME is hard to spot.</p><div class="meta">Domains: zusammenmessen.de and .org unregistered. Checked: DNS, whois, 20 Nov 2026</div></article>
+  <article class="patch st-idea" id="N-mehrheit" data-status="idea"><div class="name">MEhrheit</div><p>German for majority; the same pun as MEjority.</p><p class="risk">mehrheit.de and .org are taken; only me-mehrheit.de and me-mehrheit.org unregistered.</p><div class="meta">Checked: DNS, whois, 20 Nov 2026</div></article>
 </div>
 </section>
 
@@ -250,11 +269,71 @@ footer{margin-top:48px;font-family:"Atkinson Hyperlegible",sans-serif;font-size:
 <h2>Rejected</h2>
 <div class="quilt">
   <article class="patch st-rej" id="N-forest" data-status="rejected"><div class="name">Rootcause</div><p>Also Sharewood, Commonroot, Rainroot, Dropwise. Reason: too forest or tribal.</p></article>
+  <article class="patch st-rej" id="N-understandme" data-status="rejected"><div class="name">understandME</div><p>Understand ME: understand the illness, understand me. Alex likes the idea (20 Nov 2026) but finds the word too long; he asked for shorter words with the same meaning.</p><p class="risk">Only understandme.now is unregistered; .org, .net, .de, .app and .com are taken.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-begreifme" data-status="rejected"><div class="name">begreifME</div><p>German: grasp ME, in the sense of finally getting it.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Domains: begreifme.now, .org, .net, .de, .app and .com all unregistered. Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-kapierme" data-status="rejected"><div class="name">kapierME</div><p>German, colloquial: get ME.</p><p class="risk">Casual tone; may not sound like science.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Domains: kapierme.now, .org, .net, .de, .app and .com all unregistered. Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-learnme" data-status="rejected"><div class="name">learnME</div><p>Learn about ME, learn about myself.</p><p class="risk">learnme.now and .net unregistered; .org, .de, .app and .com taken.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-mapme" data-status="rejected"><div class="name">mapME</div><p>Map the illness; fits the symptom tree and the mapping between instruments.</p><p class="risk">Only mapme.now is unregistered.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-unravelme" data-status="rejected"><div class="name">unravelME</div><p>Unravel the illness thread by thread.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Domains: unravelme.now, .org, .net and .de unregistered; .app and .com taken. Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-untangleme" data-status="rejected"><div class="name">untangleME</div><p>Untangle a knot of symptoms.</p><p class="risk">untangleme.now, .net and .de unregistered; .org, .app and .com taken.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-decipherme" data-status="rejected"><div class="name">decipherME</div><p>Decipher the illness.</p><p class="risk">Long. decipherme.now, .org, .de and .app unregistered; .net and .com taken.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-crackme" data-status="rejected"><div class="name">crackME</div><p>Crack the puzzle. A "crackme" is also a reverse-engineering exercise, which fits the software angle.</p><p class="risk">Can read as "break me". crackme.now and .app unregistered; the rest taken.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-explainme" data-status="rejected"><div class="name">explainME</div><p>Explain ME.</p><p class="risk">Only explainme.now is unregistered.</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-readme" data-status="rejected"><div class="name">readME</div><p>Like a README file: the first thing you read to understand a system. Related: knowME, getME, debugME.</p><p class="risk">All four names are registered on every checked ending (.now, .org, .net, .de, .app, .com).</p><p>Reason: not for Alex (20 Nov 2026).</p><div class="meta">Checked: DNS, whois, registry RDAP, 20 Nov 2026</div></article>
+  <article class="patch st-rej" id="N-meassembly" data-status="rejected">
+    <div class="name">MEassembly</div>
+    <p>A gathering or parliament of people with ME; starts with "meas…" as in measure.</p>
+    <p class="risk">Hard to read at first glance; needs clear capitalisation.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-me-alliance" data-status="rejected">
+    <div class="name">ME Alliance</div>
+    <p>Joined forces.</p>
+    <p class="risk">Sounds like an advocacy organisation; ME Association and #MEAction exist.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-me-ally" data-status="rejected">
+    <div class="name">ME ally</div>
+    <p>Warm, friendly companion.</p>
+    <p class="risk">A bit soft, little science.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-piecewise" data-status="rejected">
+    <div class="name">Piecewise</div>
+    <p>Piece by piece toward understanding, with a quiet "wise".</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-mosaic" data-status="rejected">
+    <div class="name">Mosaic</div>
+    <p>Each tile is small; together they form the picture.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-mycelium" data-status="rejected">
+    <div class="name">Mycelium</div>
+    <p>The underground network that shares nutrients between trees; "MyCelium" reads as personal and collective.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-tributary" data-status="rejected">
+    <div class="name">Tributary</div>
+    <p>Small streams that together become a river.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-quorum" data-status="rejected">
+    <div class="name">Quorum</div>
+    <p>Enough voices to decide; enough data to reach evidence.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-ensemble" data-status="rejected">
+    <div class="name">Ensemble</div>
+    <p>Many small parts, one result; also a statistics and ML term.</p>
+    <p>Reason: struck from the app names by Alex (20 Nov 2026); liked before.</p>
+  </article>
+  <article class="patch st-rej" id="N-graspme" data-status="rejected"><div class="name">graspME</div><p>Reason: sounds weird (Alex, 20 Nov 2026).</p></article>
   <article class="patch st-rej" id="N-study-me-cfs" data-status="rejected"><div class="name">Study ME/CFS</div><p>Reason: sounds like a research study, too descriptive to protect, slash breaks URLs.</p></article>
 </div>
 </section>
 
-<footer>Edit rule: change <code>data-status</code> and move the patch to its section; never delete. Record date and method of every availability check. Last updated 3 Nov 2026.</footer>
+<footer>Edit rule: change <code>data-status</code> and move the patch to its section; never delete. Record date and method of every availability check. Last updated 22 Nov 2026.</footer>
 </div>
 </body>
 </html>
