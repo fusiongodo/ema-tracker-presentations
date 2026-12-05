@@ -526,3 +526,33 @@ Prüfstand: Websuche am 05.12.2026, von mir (KI). Kein Mensch.
 | **(b) Agomelatin, G-BA-PM Nr. 1322** | **Lesart stimmt, eine Präzisierung** | Zugelassen nur für **depressive Episoden bei Erwachsenen** (EMA, Valdoxan, seit 2009). PM 1322 vom 02.04.2026 „Long/Post-COVID: Vier Wirkstoffe werden im Off-Label-Use verordnungsfähig“: zur Behandlung der **Fatigue** bei postinfektiöser ME/CFS und bei Long/Post-COVID, zulasten der GKV (Anlage VI). Bedingung: Verordnungsfähig sind nur Präparate, deren Hersteller die **Haftung übernommen** hat; das schließt an [49] an. Ob der Beschluss im Bundesanzeiger veröffentlicht und in Kraft ist, wurde nicht geprüft. |
 
 **Prüfstand.** [49] Baden-Württemberg: Volltext von mir maschinell gelesen. [50]: Volltext auf der Gerichtsseite (Hilfsagent). [51]: Abstract von mir gelesen. (a): Abstracts über Europe PMC (Hilfsagent). (b): EMA-Seite und PM gelesen (Hilfsagent). Kein Mensch, keine zweite Prüfung.
+
+## Z. Versorgung 2025 und Zahl der Betroffenen Long COVID gegen MS (5.12.2026, Anfrage Präsentation v1)
+
+### Z1. Versorgung, Ersatz für Froehlich 2021
+**Gloeckl R et al. Versorgungssituation von 3345 Long-COVID-Betroffenen in Deutschland. Pneumologie 2025, doi:10.1055/a-2725-5650** (Umfrage LoCoVers, März/April 2025, bundesweit online, n = 3.345, 81,5 % Frauen; mit BAG Selbsthilfe). Volltext von mir gelesen.
+- **97,2 %** bewerten ihre Versorgung als „schlecht“ oder „sehr schlecht“.
+- **Nur etwa die Hälfte** bekam einen Termin in einem Long-COVID-Zentrum; **durchschnittliche Wartezeit 8,2 Monate** (± 6,9).
+- 93 % waren bei mehr als 3 Ärzten, 21,5 % bei mehr als 10.
+- 41,4 % zahlten mehr als 1.000 € selbst, 11,3 % mehr als 10.000 €.
+- Einschränkung: selbst rekrutierte Online-Stichprobe, nur Long COVID (davon 12,2 % Post-Vac), keine eigene ME/CFS-Auswertung.
+
+**Folienvorschlag:** „8 Monate Wartezeit auf ein Long-COVID-Zentrum, 97 % bewerten ihre Versorgung als schlecht (n = 3.345, 2025).“
+
+Spezialambulanzen allein für ME/CFS bei Erwachsenen: laut einer Gemeinderatsanfrage in Karlsruhe nur die Charité. Das ist eine Sekundärquelle mit unklarem Stand; **nicht auf die Folie**.
+
+### Z2. Zahl der Betroffenen: Long COVID gegen Multiple Sklerose
+
+**Weltweit (sauber, empfohlen):**
+- **Long COVID:** Bis Ende 2023 waren schätzungsweise **rund 400 Millionen Menschen** betroffen (Al-Aly et al. 2024, Nat Med, siehe Teil C). Das ist eine kumulative Schätzung.
+- **MS:** **2,9 Millionen** Menschen leben mit MS (Atlas of MS, MSIF, Update 2023; 2020 waren es 2,8 Millionen).
+- **Der Satz ist damit belegt:** Selbst wenn nur ein Bruchteil der Long-COVID-Fälle anhält, sind es um Größenordnungen mehr Betroffene als bei MS, und trotzdem erscheinen weniger Arbeiten (Teil R).
+
+**Deutschland (heikel, nicht empfohlen):**
+- **MS:** rund 250.000–280.000 Menschen. Laut Zi-Versorgungsatlas (Kassendaten) liegt die Diagnoseprävalenz 2015 bei 0,32 %.
+- **Long COVID:** Die Zahl hängt stark von der Quelle ab:
+  - Modell von ME/CFS Research Foundation und Risklayer: **rund 757.000 Ende 2025**, keine Erhebung.
+  - RKI, abgerechnete Post-COVID-Fälle in der GKV, erstes Quartal 2025: **220.366 (0,3 %)**. Das ist **etwa so viel wie bei MS**, erfasst aber nur Behandelte.
+- **Für Deutschland nur mit beiden Zahlen nennen, sonst lieber die weltweiten Zahlen nehmen.**
+
+**Prüfstand.** Z1: Volltext von mir maschinell gelesen. Z2: Atlas of MS, Zi und RKI nur aus Suchergebnissen (sekundär); Al-Aly wurde schon in Teil C geprüft. Kein Mensch.
