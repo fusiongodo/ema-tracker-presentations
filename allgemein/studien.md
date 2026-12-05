@@ -446,3 +446,70 @@ Auftrag von Präsentation v1 nach Alex' Absage an die Folie „Es gibt Daten, ab
 **Epitalon:** In PubMed gibt es 166 Treffer insgesamt, 0 zu ME/CFS oder Long COVID, und 5 RCTs, alle älter und aus anderen Anwendungsgebieten.
 **BDNF-fördernde Peptide (Semax, Selank, Cerebrolysin):** 0 Studien zu ME/CFS. Zu Long COVID gibt es 1 RCT (Cerebrolysin bei Riech- und Geschmacksverlust nach COVID, 2023), aber keine zu Fatigue.
 Gesucht in PubMed am 05.12.2026, Titel und Abstract, Begriffe wie in T. Eingeordnet von der KI nach Titel und Publikationstyp.
+
+## V. Mechanistisch plausibel, klinisch ungeprüft: Beispiel GLP-1 (5.12.2026, Anfrage Präsentation v1, Hilfsagent)
+
+Gesucht am 05.12.2026 in PubMed (E-utilities, Titel/Abstract) und in ClinicalTrials.gov (API v2).
+
+**(a) GLP-1-Rezeptoragonisten senken Entzündungsmarker**
+- Kanbay et al. 2026, Diabetes Obes Metab, doi:10.1111/dom.71106: 41 RCTs bei Typ-2-Diabetes. **CRP sinkt** (SMD −0,37 [−0,59; −0,14]); IL-6 und TNF-α sinken nicht signifikant. **Beste Zitierquelle**, weil aktuell und nüchtern.
+- Milluzzo et al. 2026, Int J Obes, doi:10.1038/s41366-026-02189-x: Semaglutid ohne Diabetes, 9 RCTs, n = 6.239, **CRP −41 %** gegenüber Placebo. Läuft parallel zu rund 12 % Gewichtsverlust; die Autoren haben Interessenkonflikte mit Novo Nordisk.
+- Ergänzend Bray 2021 (40 RCTs: CRP und TNF-α gesenkt) und Ren 2025 (52 RCTs: CRP, TNF-α, IL-6, IL-1β gesenkt; sehr heterogen).
+
+**(b) Dieselben Marker bei Long COVID und ME/CFS**
+- **Long COVID:** Almulla et al. 2024, Brain Behav Immun, doi:10.1016/j.bbi.2024.07.036: 103 Studien, CRP und 21 Zytokine erhöht. Yin 2023: IL-6 erhöht, auch gegenüber Genesenen, aber sehr heterogen. Yong 2023: CRP gegenüber Genesenen nur leicht erhöht (SMD 0,20).
+- **ME/CFS: uneinheitlich.** Strawbridge et al. 2019, Neurosci Biobehav Rev, doi:10.1016/j.neubiorev.2019.08.011: 42 Studien; CRP, TNF und TGF-β erhöht, viele andere Marker nicht; Entzündung sei „wohl kein Kernmerkmal bei allen“. Corbitt 2019: Zytokine „inconclusive“.
+
+**(c) Studien zu GLP-1-Agonisten bei ME/CFS oder Long COVID**
+- **ME/CFS:** 0 Studien, weder in PubMed noch registriert. Es gibt nur eine Übersichtsarbeit, die GLP-1 mechanistisch begründet (Ruhrländer, Schieffer et al. 2026, Endocr Rev, doi:10.1210/endrev/bnag009).
+- **Long COVID:** keine Ergebnisse aus kontrollierten Studien. Registriert sind zwei große placebokontrollierte Studien: Tirzepatid (Scripps, NCT07128082, n = 1.000, aktiv) und Semaglutid (NIH RECOVER-TLC, NCT07958028, n = 774, Start Dez. 2026). Eine Kohortenstudie (Preprint 2026, Typ-2-Diabetes) fand kein geringeres Long-COVID-Risiko unter GLP-1-Agonisten.
+
+**(d) Übersichtsarbeiten, die Kandidaten aus Mechanismen ableiten**
+- **Bonilla et al. 2023**, Front Immunol, doi:10.3389/fimmu.2023.1129459 (RECOVER Interventions Taskforce): Kandidaten nach Mechanismus geordnet:
+
+  | Mechanismus | Kandidaten |
+  |---|---|
+  | Viruspersistenz | Antivirale Mittel |
+  | Immundysregulation | LDN, Tocilizumab, Statine |
+  | Mikrothromben | Gerinnungshemmer |
+  | Reaktivierung latenter Viren | Valaciclovir |
+  | Fibrose | Pirfenidon |
+  | Mitochondrien | AXA1125 |
+
+  **Am besten geeignet als Beleg für „viele mechanistisch plausible Kandidaten“.**
+- Davis, McCorkell, Vogel, Topol 2023, Nat Rev Microbiol, doi:10.1038/s41579-022-00846-2, Tabelle 1 „Candidate treatments“: mehr als 15 Kandidaten.
+- Baptista 2026, Front Med: 14 von Klinikern und Betroffenen priorisierte Kandidaten; **nur 6 davon haben RCTs zu Long COVID**.
+- GLP-1 steht in keiner dieser Listen.
+
+**Vorschlag für den Artikel:**
+> „In randomisierten Studien senken GLP-1-Rezeptoragonisten zuverlässig das CRP (Kanbay 2026). Bei Long COVID ist CRP im Mittel leicht erhöht, bei ME/CFS sind die Entzündungsbefunde widersprüchlich (Almulla 2024; Strawbridge 2019). Ob das klinisch etwas bringt, ist offen: Für Long COVID starten gerade zwei placebokontrollierte Studien, für ME/CFS ist keine registriert. GLP-1 ist nur ein Beispiel; Übersichtsarbeiten leiten Dutzende solcher Kandidaten aus Mechanismen her (Bonilla 2023; Davis 2023).“
+
+Keine Wirksamkeitsaussage.
+
+**Prüfstand.** Hilfsagent (KI): Metaanalysen nur im Abstract gelesen. Bonilla und Davis im Volltext maschinell durchsucht. Kein zweiter Prüfer, kein Mensch. Nicht geprüft: Heterogenität und Studienqualität der Metaanalysen; die Register EU-CTR und DRKS.
+
+## W. Bezug außerhalb von Arzt und Apotheke (5.12.2026, Anfrage Präsentation v1, Hilfsagent)
+
+**Kernbefund: Für ME/CFS und Long COVID gibt es keine Erhebung dazu, wie viele Betroffene Mittel off-label, ohne Rezept, aus dem Ausland oder als Peptide bzw. Research Chemicals beziehen.** Auch die größte Therapie-Umfrage fragt nicht danach (Eckey 2025, TREATME, n = 3.925, Volltext durchsucht: nur „off-label medications … less accessible“).
+
+Einzige Bezugsquellen-Zahl:
+- Guan et al. 2026, BMC Public Health, doi:10.1186/s12889-026-28017-5. Long COVID, Großbritannien, n = 193, Anfang 2023, **nur rezeptfreie Mittel**. Bezugsquellen (n = 165): Online-Apotheke 36 %, andere Online-Quellen 33 %, **aus dem Ausland 14 %**. **42 % über der empfohlenen Dosis.** Volltext gelesen (Hilfsagent).
+
+Hinweise ohne Zahl:
+- Klocke et al. 2023 (Tübingen, n = 499): Betroffene weichen auf selbst begonnene Therapien aus.
+- The Sick Times, 14.07.2026: Peptide werden für Long COVID beworben und oft aus unregulierten Quellen gekauft. Journalismus, keine Studie.
+
+Ersatz aus anderen Gruppen:
+- Haupt, Mackey et al. 2026, PLoS One, doi:10.1371/journal.pone.0359937: GLP-1-Nutzer in den USA, **46 % kauften aus riskanten Quellen** (Umfeld, einzelne Online-Verkäufer). n = 65 von 242. Nur Abstract.
+- Pfizer-Umfrage 2010 (14 Länder): 38 % der Deutschen haben schon verschreibungspflichtige Mittel ohne Rezept online bestellt. **Pharma-finanziert, nur Pressemeldung; besser weglassen.**
+
+**Vorschlag für den Artikel:**
+> „Wie viele Menschen mit ME/CFS oder Long COVID Mittel außerhalb von Arztpraxis und Apotheke beziehen, hat bisher niemand erhoben, auch nicht die größte Therapie-Umfrage (Eckey 2025). Es gibt nur Hinweise: In einer britischen Long-COVID-Umfrage bezog jeder Siebte rezeptfreie Mittel aus dem Ausland, und 42 % nahmen mehr als die empfohlene Dosis (Guan 2026).“
+
+**Prüfstand.** Hilfsagent (KI): Guan und Eckey im Volltext maschinell gelesen, der Rest nur als Abstract oder sekundär. Kein zweiter Prüfer, kein Mensch. Nicht durchsucht: die Webseiten der Patientenverbände einzeln, die Bundestagsdrucksachen 21/8261 und 21/8566.
+
+## X. Deutsche Vergleichszahl Forschungsgeld pro Patient (5.12.2026)
+
+Bestätigt: **Es gibt keine.** Bund und DFG weisen ihre Förderung nicht nach Krankheiten aus, anders als die NIH mit RCDC. Gefunden habe ich nur Einzelprojekte (z. B. DFG 2,7 Mio. € Heidelberg, BMBF 1,6 Mio. € UKE). Möglich wäre nur eine eigene Auswertung: Förderkatalog des Bundes und DFG-GEPRIS nach Krankheitsbegriffen, abgeglichen mit den RKI-Daten BURDEN 2020; aber lückenhaft (Länder, Hochschulen, Industrie fehlen). Der Vergleich innerhalb der USA (Teil K) ist darum der saubere. Hinweis, nicht gelesen: eine Stiftungsanalyse zur Förderung von Long COVID und ME/CFS in Deutschland, 259 Förderzusagen seit 2020 (Tagesspiegel).
+
+Prüfstand: Websuche am 05.12.2026, von mir (KI). Kein Mensch.
