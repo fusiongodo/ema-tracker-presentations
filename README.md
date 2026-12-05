@@ -1,23 +1,13 @@
-# ema-tracker-presentations
+# EMA-Tracker: Präsentationen
 
-Framework, vocabulary and naming for the EMA tracker app (aggregated N-of-1 self-tracking for ME/CFS), plus the presentations built from them.
+Drei Präsentationen, je ein Ordner:
 
-Open **`index.html`** in a browser. All pages are self-contained HTML (inline CSS, Google Fonts) with a bright light theme.
+| Ordner | Präsentation | Stand |
+|---|---|---|
+| [allgemein/](allgemein/NOTIZEN.md) | Die App und das Projekt im Überblick | Notizen |
+| [statistische-methodik/](statistische-methodik/NOTIZEN.md) | Die statistische Methodik | Notizen |
+| [metaebene/](metaebene/NOTIZEN.md) | Zusammenarbeit, gUG, Nutzen für Mitwirkende, Finanzierung | Notizen |
 
-| Path | Content |
-|---|---|
-| `index.html` | Hub page |
-| `framework/vocabulary.html` | Domain vocabulary in 5 layers (community → study design → data collection → measurement → disease context) |
-| `branding/names.html` | App name proposals with status, rationale, risks and availability checks |
-| `presentations/<slug>/` | One folder per presentation: PDF + speaker notes |
-| `generated/symptom-tree/` | **Read-only** script outputs from the `symptom-tree` repo (theory, poster, tree, mapping explorer) |
+In jedem Ordner sammelt `NOTIZEN.md`, was in die Präsentation soll. Die Form der fertigen Präsentationen steht noch nicht fest.
 
-## generated/ is read-only
-
-Never edit files in `generated/`. Change the source in `symptom-tree`, then run `scripts/sync-generated.sh ../symptom-tree` and commit with `sync: …`. The CI check `protect-generated` compares every file against `generated/SHA256SUMS` and fails on any hand edit.
-
-## Conventions (for editing, mostly by Claude)
-
-- Stable IDs: terms `V-…`, names `N-…`, instruments `I-…`. Presentations reference IDs instead of copying definitions.
-- Term attributes: `data-layer` (1–5), `data-origin` (`standard` | `project`), `data-confidence` (`verified` | `unverified`). Unverified claims get checked before going on a slide.
-- Names: change `data-status` and move the patch to its section; never delete. Every availability check records date and method; only App Store Connect is definitive.
+`veraltet/` enthält den alten Stand des Repos bis zum 5.12.2026. Er ist überholt und wird nur noch von Alex gesichtet.
