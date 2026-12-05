@@ -53,6 +53,7 @@ Ein Gedanke, in dem Alex Energie spürt. Die Reihenfolge ist seine.
    - Kommunikation: mit anderen Vereinen; mit Nutzern, um zu verstehen, was sie wollen, und die App danach zu aktualisieren; vielleicht auch mit Wissenschaftlern.
    - App-Entwicklung.
    - Statistik und Data Science: viel auszuwerten, statistische Grafiken, Artikel schreiben, die in der App erscheinen.
+   - Artikel schreiben: Das Projekt will Artikel veröffentlichen und braucht dafür Leute. Themen: allgemeine Kommunikation, andere Forschung, die eigenen Ergebnisse.
    - Es gibt schon jetzt viel zu tun, und künftig kommen Aufgaben hinzu.
 3. **Etwas Gutes bewirken.** Wirklich etwas bewegen und etwas umsetzen, das benötigt wird.
 
