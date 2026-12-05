@@ -604,3 +604,27 @@ Spezialambulanzen allein für ME/CFS bei Erwachsenen: laut einer Gemeinderatsanf
 **Verworfen: Matt Might / NGLY1.** Die Eltern haben Familien gefunden und finanziert, die Forschung aber nicht geleitet. Might steht nicht unter den Autoren (Enns 2014).
 
 **Prüfstand insgesamt.** Hilfsagent (KI), Prüfstand je Punkt oben. Kein Mensch, keine zweite Prüfung.
+
+## AB. PLRC-Empfehlungen zu Outcome Measures bei Long COVID (von Alex genannt, 5.12.2026)
+
+**Soares L, Davis H, Spier E, Walker T, Davenport T, Putrino D, Peluso M, Vogel JM. Recommended long COVID outcome measures and their implications for clinical trial design, with a focus on post-exertional malaise. eBioMedicine 2025;123:106083** (online 19.12.2025, Druckausgabe Jan. 2026), doi:10.1016/j.ebiom.2025.106083, PMID 41421320, PMC12794070, Open Access. Alex' Lancet-Link (PII S2352-3964(25)00533-X) ist dieselbe Arbeit, über Crossref geprüft.
+- **Von der Patient-Led Research Collaborative?** Ja, teilweise. 4 von 8 Autoren haben die Affiliation PLRC, darunter Erst- und Letztautorin (Soares, Vogel) sowie Davis und Spier. Die übrigen sind Kliniker und Forscher. Artikeltyp: Übersichtsarbeit mit Empfehlungen.
+- **Empfehlungen zu PEM:**
+  - Jede Studie mit Menschen, die PEM haben, muss PEM erfassen.
+  - Den PEM-Phänotyp mit dem DSQ-PEM feststellen. Ausdrücklich **nicht** dazu gedacht, PEM im Verlauf zu verfolgen.
+  - Bei jeder Messung eine Einzelfrage zum aktuellen PEM stellen.
+  - Funktionsfähigkeit mit FUNCAP-27/55 und PEM Activity Questionnaire messen.
+  - 2-Tage-CPET nur bedingt; eine einzelne CPET wird nicht empfohlen.
+  - 6-Minuten-Gehtest und Sit-to-Stand sind ohne PEM-Messung als Endpunkt ungeeignet.
+  - SF-36 und Fatigue-Skalen haben Boden- bzw. Deckeneffekte.
+- **Zum Studiendesign:** Längsschnittdaten statt Einzelmessungen, Placebo-Arm, möglichst Crossover, Schweregrad und Phänotypen über die Arme ausbalancieren.
+- Registriert im Studienregister als `soares-2026-plrc-long-covid-outcome-measures`.
+
+**Abgleich mit der Instrumentenwahl der App:**
+- Das Konzept (`ema-ui-library/konzeption/custom-scores`) stützt sich vor allem auf PROMIS, DSQ und die Bell-Skala.
+- Die Arbeit erwähnt **PROMIS nicht**.
+- **FUNCAP** und den **PEM Activity Questionnaire**, die sie für PEM empfiehlt, enthält das Konzept bisher nicht.
+- Sollte die App den DSQ wiederholt nutzen, um PEM im Verlauf zu verfolgen, widerspräche das der Empfehlung (DSQ-PEM nur für den Phänotyp).
+- „Die App berücksichtigt diese Empfehlungen“ ist darum so **nicht gedeckt**. Gedeckt wäre: „Die App erfasst PEM bei jeder Messung“, falls das stimmt; das wäre der Kernpunkt der Arbeit.
+
+**Prüfstand.** Volltext auf PMC (Hilfsagent). Bibliografie über Crossref und Europe PMC (Register-Skript). Abgleich mit dem Konzept von mir nur per Stichwortsuche, nicht inhaltlich gelesen. Kein Mensch.
