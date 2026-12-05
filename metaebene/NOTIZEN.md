@@ -51,6 +51,7 @@ Ein Gedanke, in dem Alex Energie spürt. Die Reihenfolge ist seine.
 2. **Das Projekt macht richtig Spaß.** Man kann in allen Bereichen mitarbeiten, es gibt viele Facetten. Für jeden, der genug Energie hat, ist ein spannendes Thema dabei.
    - Design und künstlerischer Ausdruck: eigene Design-Komponenten-Library, viele 3D-Modelle, UI-Embleme in Blender, 3D-Animationen. Wunsch: ein richtig schöner Avatar, freundlich und süß.
    - Kommunikation: mit anderen Vereinen; mit Nutzern, um zu verstehen, was sie wollen, und die App danach zu aktualisieren; vielleicht auch mit Wissenschaftlern.
+   - App-Entwicklung.
    - Statistik und Data Science: viel auszuwerten, statistische Grafiken, Artikel schreiben, die in der App erscheinen.
    - Es gibt schon jetzt viel zu tun, und künftig kommen Aufgaben hinzu.
 3. **Etwas Gutes bewirken.** Wirklich etwas bewegen und etwas umsetzen, das benötigt wird.
