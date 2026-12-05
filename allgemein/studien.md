@@ -556,3 +556,51 @@ Spezialambulanzen allein für ME/CFS bei Erwachsenen: laut einer Gemeinderatsanf
 - **Für Deutschland nur mit beiden Zahlen nennen, sonst lieber die weltweiten Zahlen nehmen.**
 
 **Prüfstand.** Z1: Volltext von mir maschinell gelesen. Z2: Atlas of MS, Zi und RKI nur aus Suchergebnissen (sekundär); Al-Aly wurde schon in Teil C geprüft. Kein Mensch.
+
+## AA. Folie 2 „Was Patient-Led Research ist“: Grundsätze der PLRC und Beispiele (5.12.2026, Anfrage Präsentation v1, Hilfsagent)
+
+### AA1. Patient-Led Research Collaborative (PLRC)
+- **Herkunft:** entstand aus der „Body Politic COVID-19 Support Group“ (Online-Selbsthilfegruppe, Frühjahr 2020). Gina Assaf startete am **21.04.2020** die erste Umfrage, der erste Bericht erschien am 11.05.2020. Quelle: McCorkell et al. 2021, Pain Rep 6:e913, doi:10.1097/PR9.0000000000000913. Volltext.
+- **Selbstbeschreibung heute:** „an international group of people with Long COVID and infection-associated chronic conditions“ (patientresearchcovid19.com). Volltext.
+- **Eine ausdrückliche Liste von Grundsätzen oder Werten gibt es nicht.** Durchsucht: Website samt Sitemap, Scorecards, McCorkell 2021.
+- **Kürzeste Selbstbeschreibung als Liste (Vision, Startseite):** „research … is equitable, patient-centered, efficient, and transformative.“ Deutsch: Forschung, die gerecht, patientenzentriert, effizient und verändernd ist.
+- **Kernsätze aus McCorkell 2021, als Grundsätze verwendbar:**
+
+| Original | Deutsch |
+|---|---|
+| „patients are not only involved, but actually lead the research“ | Betroffene sind nicht nur beteiligt, sie leiten die Forschung. |
+| „there is no degree that can give you the lived experience of an illness“ | Kein Abschluss ersetzt die eigene Krankheitserfahrung. |
+| „answer the questions that will most help patients while being able to release results quickly and publicly“ | Die Fragen beantworten, die Betroffenen am meisten helfen; Ergebnisse schnell und öffentlich teilen. |
+| „patients are still patients … prioritize their health above the research“ | Die eigene Gesundheit geht vor der Forschung. |
+
+- **Liste als Alternative: die fünf Bereiche der CMSS/PLRC Patient-Led Research Scorecards** (gefördert von PCORI): Entscheidungsmacht bei den Betroffenen, Beteiligung in jeder Forschungsphase, Belastung der Betroffenen begrenzen, Bereitschaft der Forschungseinrichtung, Bereitschaft der Patientengruppe. Das sind Bewertungsdimensionen, keine Grundsätze. Gesehen wurde nur die Revision von 12/2026.
+- **Patient-Led Research Fund:** Ein Gremium aus 15 Betroffenen vergab 4,8 Mio. $. Zitat: „a change from the typical power dynamic of biomedical research“.
+
+**Folienvorschlag Grundsätze (drei Zeilen, nach McCorkell 2021):**
+1. Betroffene leiten, nicht nur beraten.
+2. Gefragt wird, was Betroffenen am meisten hilft; Ergebnisse werden schnell und öffentlich geteilt.
+3. Gesundheit geht vor Forschung.
+
+### AA2. Beispiele (stärkstes zuerst)
+**A. Davis et al. 2021, EClinicalMedicine 38:101019, doi:10.1016/j.eclinm.2021.101019 (PLRC). Empfohlen.**
+- **Wer leitete:** Alle Autoren sind Betroffene und arbeiteten ehrenamtlich. Frage, Fragebogen, Auswertung und Veröffentlichung lagen beim Team.
+- **Was herauskam:** Long COVID ist eine Multisystem-Erkrankung; nach sechs Monaten am häufigsten sind Fatigue, Zustandsverschlechterung nach Belastung (PEM) und kognitive Störungen. Es gibt Rückfälle, ausgelöst vor allem durch körperliche oder geistige Aktivität und Stress.
+- **Übernommen:** Die **WHO-Falldefinition** (Soriano et al. 2022, Lancet Infect Dis 22:e102) zitiert Davis 2021 in der Definition selbst. Dort steht auch „Symptoms might also fluctuate or relapse over time“, und die WHO würdigt den Aktivismus der Betroffenen.
+- **Folie:** „Long-COVID-Betroffene entwarfen 2020 selbst eine internationale Umfrage, werteten sie aus und veröffentlichten sie; die WHO-Falldefinition verweist auf diese Arbeit.“
+- **Prüfstand:** Volltext (Davis, WHO-Artikel, McCorkell). **Nicht geprüft:** ob die NASEM-Definition 2024 oder NICE Davis zitieren; ob Davis 2021 „als Erste“ PEM dokumentiert hat. Beides **nicht behaupten**.
+
+**B. PXE International: Sharon und Patrick Terry, Gen ABCC6 (2000). Empfohlen.**
+- **Wer leitete:** Eltern zweier betroffener Kinder. Sie gründeten 1995 PXE International, bauten eine Blut- und Gewebebank auf und brachten konkurrierende Labore in einem Konsortium zusammen. Die Laborarbeit machten die Partnerlabore.
+- **Was herauskam:** Das Krankheitsgen ABCC6 wurde gefunden. Zwei Arbeiten in Nature Genetics 2000 mit Sharon Terry als Ko-Autorin: Le Saux et al., doi:10.1038/76102; Bergen et al., doi:10.1038/76109.
+- **Bestätigt:** von einem unabhängigen Labor (Ringpfeil 2000, PNAS) und an 122 Patienten (Le Saux 2001, AJHG).
+- **Folie:** „Eltern zweier betroffener Kinder gründeten eine Patientenorganisation, bauten eine Biobank auf und entdeckten als Ko-Autoren das Krankheitsgen mit (2000).“
+- **Prüfstand:** Autorenlisten und Abstracts, Übersichtsarbeit Moitra 2017 im Volltext. Das Patent nur sekundär.
+
+**C. Lithium bei ALS (2008–2011): nur als Grenzfall, eher weglassen.**
+- **Angestoßen von Betroffenen:** Karen Felzer und der ALS-Patient Humberto Macedo starteten eine Tabelle für Selbstversuche (Frost et al. 2008, AMIA, Volltext).
+- **Ausgewertet und veröffentlicht von der Firma PatientsLikeMe:** Wicks et al. 2011, Nat Biotechnol, „no effect of lithium“. Bestätigt durch zwei RCTs (Aggarwal 2010; UKMND-LiCALS 2013).
+- **Keine durchgehend patientengeleitete Forschung.**
+
+**Verworfen: Matt Might / NGLY1.** Die Eltern haben Familien gefunden und finanziert, die Forschung aber nicht geleitet. Might steht nicht unter den Autoren (Enns 2014).
+
+**Prüfstand insgesamt.** Hilfsagent (KI), Prüfstand je Punkt oben. Kein Mensch, keine zweite Prüfung.
